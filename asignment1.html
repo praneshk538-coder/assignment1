@@ -1,0 +1,61 @@
+<script>
+    //var
+var studentname="pk";
+console.log("var:",studentname);
+
+studentname="pranesh";
+console.log("var:",studentname);
+
+//const
+
+
+const name="oh";
+console.log("const:",name);
+
+studentname="hi";
+console.log("const:",name);
+
+
+// let
+
+
+let command="hi"
+console.log("const:",command);
+
+command="bye";
+console.log("const:",command);
+
+
+
+
+
+//task2
+
+// Global Variable
+var globalVar = "I am Global";
+
+function demoFunction() {
+
+    // Function Scoped Variable
+    var functionVar = "I am Function Scoped";
+
+    console.log(globalVar);    
+    console.log(functionVar);  
+
+    if (true) {
+
+        // Block Scoped Variable
+        let blockVar = "I am Block Scoped";
+
+        console.log(globalVar);    
+        console.log(functionVar);  
+        console.log(blockVar);    
+    }
+
+}
+
+demoFunction();
+
+console.log(globalVar); 
+
+</script>
